@@ -1,6 +1,6 @@
 - Howdy🤠 I’m Louis
-- Backend heavy lifter🏋🏽‍♂️laravel artisan🏂 and Flutter mobile developer📱🐦 
-- Tools of trade(for work): Laravel/Php, Golang and Flutter
+- Backend heavy lifter🏋🏽‍♂️laravel artisan🏂 
+- Tools of trade(for work): Laravel/Php, Golang and NestJS
 - 🤝🏾looking to collaborate on web and Mobile app projects 
 - 📫 How to reach me -> Lou.ikwuegbu@gmail.com
 
