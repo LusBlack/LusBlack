@@ -1,8 +1,8 @@
 - Howdy🤠 I’m Louis
-- Backend heavy lifter🏋🏽‍♂️laravel artisan🏂 
+- Backend heavy lifter🏋🏽‍♂️, gopher🏌🏾‍♂️and laravel artisan🏂 
 - Tools of trade(for work): Laravel/Php, Golang and NestJS
 - 🤝🏾looking to collaborate on web and Mobile app projects 
-- 📫 How to reach me -> Lou.ikwuegbu@gmail.com
+- 📫 How to reach me -> Lez.ikwuegbu@gmail.com
 
 <!---
 LusBlack/LusBlack is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
