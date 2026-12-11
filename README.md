@@ -1,4 +1,4 @@
-- Howdy🤠 I’m Louis
+- Howdy🤠 I’m Lezie
 - Backend heavy lifter🏋🏽‍♂️, gopher🏌🏾‍♂️and laravel artisan🏂 
 - Tools of trade(for work): Laravel/Php, Golang and NestJS
 - 🤝🏾looking to collaborate on web and Mobile app projects 
